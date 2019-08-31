@@ -1,0 +1,1 @@
+[skyssu mynd úr skotleik](https://raw.githubusercontent.com/Arijons/FORR3FL05EU/master/mynd.jpg)
