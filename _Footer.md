@@ -1,0 +1,1 @@
+[Hugmyndir á leik] (https://github.com/Arijons/FORR3FL05EU/blob/master/Hugmyndir%20á%20leik.odt)
