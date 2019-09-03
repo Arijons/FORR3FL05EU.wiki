@@ -1,0 +1,1 @@
+Kynning á skotleik
