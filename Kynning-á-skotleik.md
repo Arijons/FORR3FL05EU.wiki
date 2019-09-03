@@ -1,1 +1,1 @@
-Kynning á skotleik
+[Kynning á skotleik](https://github.com/Arijons/FORR3FL05EU/blob/master/Kynning%20%C3%A1%20skotleik.pdf)
