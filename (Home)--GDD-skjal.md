@@ -1,1 +1,1 @@
-[GDD skjal](https://github.com/Arijons/FORR3FL05EU/blob/master/GDD.odt)
+[GDD skjal](https://github.com/Arijons/FORR3FL05EU/blob/master/GDD.pdf)
