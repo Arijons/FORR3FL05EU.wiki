@@ -1,1 +1,1 @@
-[Project](https://github.com/Arijons/FORR3FL05EU/wiki)
+Ýttu [hér](https://github.com/Arijons/FORR3FL05EU/project) til að fara inn í yfirlit yfir verkefnið/project
