@@ -1,4 +1,4 @@
-# Skylduverk
+* * # Skylduverk
 
 ## Verkefni2:
 1. Búinn að búa til project með öllum verkþáttunum sem ég þarf að gera, með label, assignee, milestones sem heitir skylduverk.
