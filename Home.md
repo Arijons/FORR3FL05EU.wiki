@@ -1,5 +1,5 @@
-# FORR3FL05EU
-## _Leikjaforritun II_
+# Skylduverk
+## _Skotleikur
 
 Þetta er "first person" þar sem leikmaðurinn gengur um með byssuna sína í yfirgefnum húsum og berst við óvinina.
 Ég ætla ekki að hafa of mikið af aukahlutum eða flækjum í byrjun.  Ég ætla að reyna að láta leikinn virka almennilega fyrst og
