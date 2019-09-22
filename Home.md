@@ -10,7 +10,7 @@ Leikurinn verður í subfolder á sem heitir Skylduverk-leikur, hann er enn tóm
 
 
 
-## _Skotleikur
+## Skotleikur
 
 
 
