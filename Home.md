@@ -1,7 +1,7 @@
 # Skylduverk
 
 ## Verkefni2:
-1. Búinn að búa til project með öllum verkþáttunum sem ég þarf að gera, með label, assignee, milestones .
+1. Búinn að búa til project með öllum verkþáttunum sem ég þarf að gera, með label, assignee, milestones sem heitir skylduverk.
 2. kominn inn á discord eins og þú veist
 3. Búinn að setja github desktop upp hjá mér svo að ég geti unnið á tölvunni minni og pushað breytingum beint á github.
 Leikurinn verður í subfolder á sem heitir Skylduverk-leikur, hann er enn tómur
