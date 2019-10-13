@@ -1,6 +1,6 @@
 # Skylduverk
  ## Verkefni3:
-1. Búinn að klára öll issue sem voru í vörðu 3.
+1. Búinn að klára öll issue sem voru í vörðu 3,[ýttu hérna](https://github.com/Arijons/FORR3FL05EU/projects/5)
 2. Búinn að gera keyrsluútgáfu  1 fyrir windows og mac og skilaði þessu með
 3. Byrjaði svolítið seint að tíma mæla með Clockify en gerði það við öll issuin í dag sem ég var að klára.  Kveiki svo á fyrsta milestone 4 verkefninu á morgun
 4. Skilaði screencast mynd, set seinna youtube link 
