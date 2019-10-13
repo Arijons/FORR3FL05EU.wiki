@@ -1,6 +1,11 @@
 # Skylduverk
  ## Verkefni3:
-Varða (e. milestone) sem sýnir verk (e. issues) sem voru unnin fyrir verkefni 3.
+1. Búinn að klára öll issue sem voru í vörðu 3.
+2. Búinn að gera keyrsluútgáfu  1
+3. 
+
+
+1. 
 • Útgáfun (e. release) með smíð (e. build) af frumgerð (window og mac).
 • Tímamælingar á öllum verkeiningum (e. issue) í vörðunni (e. milestone) fyrir verkefni 3.
 Setjið í Wiki tengil sem vísar í tímayfirliti (e. summary report) í Clockify.
