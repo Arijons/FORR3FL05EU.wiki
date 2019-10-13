@@ -1,6 +1,5 @@
-* * # Skylduverk
-
-## Verkefni3:
+# Skylduverk
+ ## Verkefni3:
 Varða (e. milestone) sem sýnir verk (e. issues) sem voru unnin fyrir verkefni 3.
 • Útgáfun (e. release) með smíð (e. build) af frumgerð (window og mac).
 • Tímamælingar á öllum verkeiningum (e. issue) í vörðunni (e. milestone) fyrir verkefni 3.
