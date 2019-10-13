@@ -1,1 +1,1 @@
-(https://jvunity.weebly.com/black-series.html) og [Kutcenko Dmitry](https://assetstore.unity.com/packages/3d/environments/industrial/rpg-fps-game-assets-for-pc-mobile-industrial-set-v2-0-86679)
+[jimmy vegas](https://jvunity.weebly.com/black-series.html) en Jimmy er með youtube námskeið sem ég er að nota og [Kutcenko Dmitry](https://assetstore.unity.com/packages/3d/environments/industrial/rpg-fps-game-assets-for-pc-mobile-industrial-set-v2-0-86679) sem er með mjög skemmtilegt iðnaðardót sem ég er að nota.
