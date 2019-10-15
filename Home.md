@@ -6,7 +6,7 @@
 4. Skilaði screencast mynd, [ ýttu hér](https://www.youtube.com/watch?v=IN0JvhW7IL4)
 5. Búinn að gera nokkur byssuskrift í C# sem eru með íslenskum commentum ,[ýttu hérna](https://github.com/Arijons/FORR3FL05EU/tree/master/Skylduverk-leikur/Assets/scripts)
 6. Setti link inn á repositorið með öllum skrám sem eru sinkaðar við Unity skrárnar á tölvunni minni, [ýttu hér](https://github.com/Arijons/FORR3FL05EU/tree/master/Skylduverk-leikur)
-7. Setti link í asset store þar sem ég fékk ókeypis hús, malbik og svoleiðis og á Jimmy vegas sem ég er að nota mikið en hann gerir reyndar allt í js svo ég þarf að aðlaga skriftin hans í C# og breyta. [Jimmy Vegas](https://jvunity.weebly.com/black-series.html) og [Kutcenko Dmitry](https://assetstore.unity.com/packages/3d/environments/industrial/rpg-fps-game-assets-for-pc-mobile-industrial-set-v2-0-86679)
+7. Setti link í asset store þar sem ég fékk ókeypis hús, malbik og svoleiðis og á Jimmy vegas sem ég er að nota mikið en hann gerir reyndar allt í js svo ég þarf að aðlaga skriftin hans í C# og breyta. [Jimmy Vegas](https://jvunity.weebly.com) og [Kutcenko Dmitry](https://assetstore.unity.com/packages/3d/environments/industrial/rpg-fps-game-assets-for-pc-mobile-industrial-set-v2-0-86679)
 
 
 
