@@ -1,8 +1,8 @@
-# Valmynd
+## Valmynd
 
 * [Verkefni 3](https://github.com/Arijons/FORR3FL05EU/wiki/Verkefni-3)
 * Verkefni 4
 * Verkefni 5
 
-## Heimildir
+### Heimildir
 
