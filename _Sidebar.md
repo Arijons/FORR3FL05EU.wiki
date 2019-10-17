@@ -1,4 +1,4 @@
-#Valmynd
+# Valmynd
 
 * [Verkefni 3](url)
 * Verkefni 4
