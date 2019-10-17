@@ -1,3 +1,3 @@
 # Nafn á leik
 
-smá texti um leikin og my
+smá texti um leikin og 
