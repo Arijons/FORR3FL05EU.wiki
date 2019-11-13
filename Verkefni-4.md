@@ -1,6 +1,6 @@
 1. [Varða](https://github.com/Arijons/FORR3FL05EU/milestone/4) fyrir verkefni 4 
 2. Útgáfun (e. release) með smíð (e. build) af leik (window og mac).
-3. Tímamælingar á öllum verkeiningum (e. issue) í vörðunni (e. milestone) .
+3. [Tímamælingar](https://github.com/Arijons/FORR3FL05EU/blob/master/Clockify_Summary_Report_09_09_2019-11_13_2019.pdf)
 4. Setjið í Wiki tengil sem vísar í tímayfirliti (e. summary report) í Clockify.
 5. Skjámyndbandsupptaka af tölvuleikjaspilun.
 6. Settu tengil á myndband sem er hýst á youtube í Wiki. Sját.d. https://screencast-o-matic.com/
