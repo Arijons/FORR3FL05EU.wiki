@@ -4,4 +4,4 @@
 4. [Skjámyndbandsupptaka](https://www.youtube.com/watch?v=rBVf6MlslYs)
 5. [Github repository](https://github.com/Arijons/FORR3FL05EU/tree/master/Skylduverk-leikur)
 6. [Linkur á script](https://github.com/Arijons/FORR3FL05EU/tree/master/Skylduverk-leikur/Assets/scripts)
-7. (Linkur á assets og turorials sem ég nota)[Jimmy Vegas](https://jvunity.weebly.com) og [Kutcenko Dmitry](https://assetstore.unity.com/packages/3d/environments/industrial/rpg-fps-game-assets-for-pc-mobile-industrial-set-v2-0-86679)
+7. Linkar á assets og turorials sem ég nota [Jimmy Vegas](https://jvunity.weebly.com) og [Kutcenko Dmitry](https://assetstore.unity.com/packages/3d/environments/industrial/rpg-fps-game-assets-for-pc-mobile-industrial-set-v2-0-86679)
