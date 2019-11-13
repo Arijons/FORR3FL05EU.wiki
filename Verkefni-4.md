@@ -4,4 +4,4 @@
 4. [Skjámyndbandsupptaka](https://www.youtube.com/watch?v=rBVf6MlslYs)
 5. [Github repository](https://github.com/Arijons/FORR3FL05EU/tree/master/Skylduverk-leikur)
 6. [Linkur á script](https://github.com/Arijons/FORR3FL05EU/tree/master/Skylduverk-leikur/Assets/scripts)
-7. Í wiki; söfn, e. tutorials og e. assets sem notast er við í leikjagerð.
+7. Setti link í asset store þar sem ég fékk ókeypis hús, malbik og svoleiðis og á Jimmy vegas sem ég er að nota mikið en hann gerir reyndar allt í js svo ég þarf að aðlaga skriftin hans í C# og breyta. [Jimmy Vegas](https://jvunity.weebly.com) og [Kutcenko Dmitry](https://assetstore.unity.com/packages/3d/environments/industrial/rpg-fps-game-assets-for-pc-mobile-industrial-set-v2-0-86679)
