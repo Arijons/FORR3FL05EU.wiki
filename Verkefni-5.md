@@ -1,9 +1,17 @@
 1. Varða (e. milestone) sem sýnir verkeiningar (e. issues) sem voru unnin fyrir verkefni 5.
+
 2. Útgáfun (e. release) með smíð (e. build) af leik fyrir viðeigandi e.platforms
+
 3. Tímamælingar á öllum verkeiningum (e. issue) í vörðunni (e. milestone) .
+
 4. Setjið í Wiki tengil sem vísar í tímayfirliti (e. summary report) í Clockify.
+
 5.[Linkur á youtube](https://www.youtube.com/channel/UCJd_V5WTzax-g2J1TbCf-9A?view_as=subscriber)
+
 6. Github repository sem inniheldur gögn ( kóða, grafík og aðrar skrár).
+
 7. Athugsemdir (e. comments) í kóðaskrám (C#) á íslensku sem útskýrir virkni og hluti í leik.
+
 8. Í wiki; söfn, e. tutorials og e. assets sem notast er við í leikjagerð.
+
 9. Samantekt: Hver væru næstu skref, ókláruð virkni, ónotaðir hlutar og virkni.
