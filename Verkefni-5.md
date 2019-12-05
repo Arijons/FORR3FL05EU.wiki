@@ -1,4 +1,4 @@
-1.[Varða sem sýnir verkeiningar](https://github.com/Arijons/FORR3FL05EU/issues?q=is%3Aissue+is%3Aclosed)
+1. [Varða sem sýnir verkeiningar](https://github.com/Arijons/FORR3FL05EU/issues?q=is%3Aissue+is%3Aclosed)
 
 2. Útgáfun (e. release) með smíð (e. build) af leik fyrir viðeigandi e.platforms
 
