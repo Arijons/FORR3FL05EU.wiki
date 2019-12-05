@@ -2,7 +2,7 @@
 
 2. Útgáfun (e. release) með smíð (e. build) af leik fyrir viðeigandi e.platforms
 
-3. Tímamælingar á öllum verkeiningum (e. issue) í vörðunni (e. milestone) [Linkur á detailed report](https://clockify.me/bookmarks/5de9761bd1f7b05531eb4ad0).
+3. [Linkur á detailed report](https://clockify.me/bookmarks/5de9761bd1f7b05531eb4ad0).
 
 4. [Linkur á Summary Reports](https://clockify.me/reports/summary) 
 
