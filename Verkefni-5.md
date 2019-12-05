@@ -1,6 +1,6 @@
 1. [Varða sem sýnir verkeiningar](https://github.com/Arijons/FORR3FL05EU/issues?q=is%3Aissue+is%3Aclosed)
 
-2. Útgáfun (e. release) með smíð (e. build) af leik fyrir viðeigandi e.platforms
+2. [Útgáfun (e. release) með smíð (e. build) af leik fyrir viðeigandi e.platforms](https://github.com/Arijons/FORR3FL05EU/releases)
 
 3. [Linkur á detailed report](https://clockify.me/bookmarks/5de9761bd1f7b05531eb4ad0) yfir vinnuna við issues
 
