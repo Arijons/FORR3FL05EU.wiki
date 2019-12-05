@@ -4,7 +4,7 @@
 
 3. Tímamælingar á öllum verkeiningum (e. issue) í vörðunni (e. milestone) .
 
-4. [Linkur á Summer Reports](https://clockify.me/reports/summary)
+4. [Linkur á Summary Reports](https://clockify.me/reports/summary) og [Linkur á detailed report](https://clockify.me/bookmarks/5de9761bd1f7b05531eb4ad0)
 
 5. [Linkur á youtbe](https://www.youtube.com/channel/UCJd_V5WTzax-g2J1TbCf-9A?view_as=subscriber)
 
