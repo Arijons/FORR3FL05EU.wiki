@@ -4,7 +4,7 @@
 
 3. Tímamælingar á öllum verkeiningum (e. issue) í vörðunni (e. milestone) .
 
-4. Setjið í Wiki tengil sem vísar í tímayfirliti (e. summary report) í Clockify.
+4. [Linkur á Summer Reports](https://clockify.me/reports/summary)
 
 5. [Linkur á youtbe](https://www.youtube.com/channel/UCJd_V5WTzax-g2J1TbCf-9A?view_as=subscriber)
 
