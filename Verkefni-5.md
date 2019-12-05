@@ -12,6 +12,7 @@
 
 7. [Linkur á C++ script með öllum íslenskum útskyringum](https://github.com/Arijons/FORR3FL05EU/tree/master/Skylduverk-leikur/Assets/scripts)
 
-8. Í wiki; söfn, e. tutorials og e. assets sem notast er við í leikjagerð.
+8. Linkar á assets og turorials sem ég nota [Jimmy Vegas](https://jvunity.weebly.com) og [Kutcenko Dmitry](https://assetstore.unity.com/packages/3d/environments/industrial/rpg-fps-game-assets-for-pc-mobile-industrial-set-v2-0-86679)
+
 
 9. Samantekt: Hver væru næstu skref, ókláruð virkni, ónotaðir hlutar og virkni.
