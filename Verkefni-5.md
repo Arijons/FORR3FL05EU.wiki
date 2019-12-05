@@ -8,7 +8,7 @@
 
 5. [Linkur á youtbe](https://www.youtube.com/channel/UCJd_V5WTzax-g2J1TbCf-9A?view_as=subscriber)
 
-6. Github repository sem inniheldur gögn ( kóða, grafík og aðrar skrár).
+6. [Linkur á öll gögn kóða og skrár](https://github.com/Arijons/FORR3FL05EU/tree/master/Skylduverk-leikur)
 
 7. Athugsemdir (e. comments) í kóðaskrám (C#) á íslensku sem útskýrir virkni og hluti í leik.
 
