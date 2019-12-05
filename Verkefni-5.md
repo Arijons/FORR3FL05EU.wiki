@@ -10,7 +10,7 @@
 
 6. [Linkur á öll gögn kóða og skrár](https://github.com/Arijons/FORR3FL05EU/tree/master/Skylduverk-leikur)
 
-7. Athugsemdir (e. comments) í kóðaskrám (C#) á íslensku sem útskýrir virkni og hluti í leik.
+7. [Linkur á C++ script með öllum íslenskum útskyringum](https://github.com/Arijons/FORR3FL05EU/tree/master/Skylduverk-leikur/Assets/scripts)
 
 8. Í wiki; söfn, e. tutorials og e. assets sem notast er við í leikjagerð.
 
