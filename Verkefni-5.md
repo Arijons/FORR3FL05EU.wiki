@@ -14,4 +14,5 @@
 8. Linkar á assets og turorials sem ég nota [Jimmy Vegas](https://jvunity.weebly.com) og [Kutcenko Dmitry](https://assetstore.unity.com/packages/3d/environments/industrial/rpg-fps-game-assets-for-pc-mobile-industrial-set-v2-0-86679)
 
 
-9. Samantekt: Hver væru næstu skref, ókláruð virkni, ónotaðir hlutar og virkni.
+9. [Samantekt: Hver væru næstu skref, ókláruð virkni, ónotaðir hlutar og virkni (https://github.com/Arijons/FORR3FL05EU/wiki/Samantekt.)
+
